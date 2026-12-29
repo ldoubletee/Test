@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dự Án</title>
+    <title>Máy lọc nước Philips - Philips water</title>
      <style>
         body {
             font-family: Arial, sans-serif;
@@ -12,10 +12,17 @@
         }
 
         header {
-            background-color: #007bff;
+            background-color: #034d9d;
             color: white;
             text-align: center;
-            padding: 25px;
+            padding: 20px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
         }
 
         nav {
@@ -44,10 +51,11 @@
         }
 
         button {
-            background-color: #007bff;
+            background-color: #034d9d;
             color: white;
             padding: 12px 25px;
             border: none;
+            font-weight: bold;
             border-radius: 5px;
             cursor: pointer;
         }
@@ -58,20 +66,89 @@
             text-align: center;
             padding: 15px;
         }
+
+        .search-btn {
+    position: absolute;
+    right: 11%;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+}
+
+.search-btn svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: white;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.search-btn:hover svg {
+    stroke: #bce7ff;
+}
+
+.search-box {
+    display: none;
+    position: absolute;
+    right: 10%;
+    top: 65px;
+    background: white;
+    padding: 12px;
+    box-shadow: 0 3px 10px #999;
+    border-radius: 5px;
+    z-index: 20;
+}
+
+.search-box.active {
+    display: flex;
+    gap: 8px;
+}
+
+.search-box input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.search-box button {
+    background: #176695;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+        
     </style>
 </head>
 <body>
     <header>
-        <h1>WELCOME TO ORRO HOME</h1>
-        <p>ELSA</p>
+        <a href="#">Trang chủ</a>
+        <a href="#">Hệ sinh thái</a>
+        <a href="#">Mua ở đâu</a>
+        <a href="#">Thông tin hậu mãi</a>
+        <a href="#">Góc chuyên gia</a>
+        <a href="#">Liên hệ</a>
+
+        <button class="search-btn" onclick="toggleSearch()">
+    <svg viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+    </svg>
+</button>
+
+<div class="search-box" id="searchBox">
+    <input type="text" placeholder="Nhập từ khóa tìm kiếm...">
+    <button onclick="alert('Đang tìm kiếm...')">Tìm kiếm</button>
+</div>
+
     </header>
 
-    <nav>
-        <a href="#">Trang chủ</a>
-        <a href="#">Giới thiệu</a>
-        <a href="#">Dịch vụ</a>
-        <a href="#">Liên hệ</a>
-    </nav>
 
     <div class="container">
         <div class="box">
@@ -91,6 +168,11 @@
     <script>
         function showMessage() {
             alert("Hello! Welcome to my website!");
+        }
+
+        function toggleSearch() {
+    document.getElementById("searchBox")
+        .classList.toggle("active");
         }
     </script>
 
