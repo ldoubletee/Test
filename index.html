@@ -227,28 +227,54 @@
             object-fit: cover;
         }    
 
+        .navbar {
+    width: 100%;
+    background: #17618d;
+    font-family: Arial, sans-serif;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
     </style>
 </head>
 <body>
     <header>
-        <a href="#">Trang chủ</a>
-        <a href="#">Hệ sinh thái</a>
-        <a href="#">Mua ở đâu</a>
-        <a href="#">Thông tin hậu mãi</a>
-        <a href="#">Góc chuyên gia</a>
-        <a href="#">Liên hệ</a>
+        <a href="#" class="nav-link">Trang chủ</a>
+
+     <div class="dropdown">Mouse over me!
+  <div class="dropdown-content">Hello World!</div>
+</div>
+
+
+        <a href="#" class="nav-link">Thông tin hậu mãi ▼</a>
+        <a href="#" class="nav-link">Góc chuyên gia ▼</a>
+        <a href="#" class="nav-link">Liên hệ ▼</a>
+
+    
+
 
         <button class="search-btn" onclick="toggleSearch()">
-    <svg viewBox="0 0 24 24">
+        <svg viewBox="0 0 24 24">
         <circle cx="10.5" cy="10.5" r="6.5"></circle>
         <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
-    </svg>
-</button>
+        </svg>
+        </button>
 
-<div class="search-box" id="searchBox">
-    <input type="text" placeholder="Nhập từ khóa tìm kiếm...">
-    <button onclick="alert('Đang tìm kiếm...')">Tìm kiếm</button>
-</div>
+        <div class="search-box" id="searchBox">
+            <input type="text" placeholder="Nhập từ khóa tìm kiếm...">
+            <button onclick="alert('Đang tìm kiếm...')">Tìm kiếm</button>
+        </div>
 
     </header>
     
