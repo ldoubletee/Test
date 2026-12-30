@@ -1,0 +1,223 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #ffffff;
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #1b2ce4;
+            text-align: center;
+            align-items: center;
+            display: flex;
+            padding: 10px 100px 0 100px;
+            justify-content: space-between;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        
+    .image-slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.image-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    cursor: grab;
+}
+
+.image-container::-webkit-scrollbar {
+    display: none;
+}
+
+.image-container img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
+
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        .prev {
+            left: 10px;
+        }
+
+        .next {
+            right: 10px;
+        }
+
+        .dots {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .dot {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            margin: 5px;
+            background: #bbb;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background: #007bff;
+        }
+    .slider {
+            width: 80%;
+            max-width: 900px;
+            height: 450px;
+            margin: 30px auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .slides {
+            display: flex;
+            height: 100%;
+            transition: transform 0.5s ease;
+        }
+
+        .slides img {
+            width: 100%;
+            height: 100%;
+            flex-shrink: 0;
+            object-fit: cover;
+        }    
+
+.contact {
+            display: flex;
+            align-items: center;
+            text-align: right;
+            gap: 30px;
+        }
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1b2ce4;
+    font-size: 14px;
+}
+
+.icon-header {
+    width: 25px;
+    height: 25px;
+    fill: white;
+}  
+
+.logo {
+    width: 150px;
+    height: auto;
+    margin-right: 20px;
+}
+
+/* Thanh menu */
+.content {
+    background-color: #ffffff;
+    display: flex;
+    margin: 0 100px 0 100px;
+}
+
+.content-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    height: 50px;
+    width: 100%;
+    background-color: #034d9d;
+}
+
+.content-bar a {
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* Các mục menu */
+.menu-item {
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* Mega Menu */
+.mega-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 890px;
+    background-color: white;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+/* Khi rê chuột vào Hệ sinh thái */
+.ecosystem:hover .mega-menu {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Tiêu đề từng cột */
+.menu-column h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+/* Các đường link */
+.menu-column a {
+    display: block;
+
+    color: #888;
+    text-decoration: none;
+
+    font-size: 16px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #eee;
+}
+
+/* Hiệu ứng khi rê chuột vào link */
+.menu-column a:hover {
+    color: #17658f;
+}
