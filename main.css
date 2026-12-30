@@ -7,11 +7,19 @@
 
         header {
             font-family: 'Roboto', sans-serif;
-            background-color: #1b2ce4;
+            background-color: #137CC1;
             text-align: center;
             align-items: center;
             display: flex;
             padding: 10px 250px 10px 250px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 5px;
+            align-items: center;
+
         }
 
         footer {
@@ -86,12 +94,11 @@
         }
 
         .dot.active {
-            background: #007bff;
+            background: #137CC1;
         }
 
     .midle.content {
-         max-width: 1000px;
-         
+        max-width: 1000px;
     }    
     .slider {
             width: 80%;
@@ -100,6 +107,7 @@
             position: relative;
             overflow: hidden;
             border-radius: 12px;
+            padding-top: 50px;
         }
 
         .slides {
@@ -128,7 +136,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #1b2ce4;
+    color: #137CC1;
     font-size: 14px;
 }
 
@@ -260,7 +268,7 @@
 
         .dropdown1 a:hover {
             background: #eee;
-            color: blue;
+            color: #137CC1;
         }
 
         .menu-item:hover .dropdown2 {
@@ -269,7 +277,7 @@
 
         .dropdown2 a:hover {
             background: #eee;
-            color: blue;
+            color: #137CC1;
         }
 
         .menu-item:hover .dropdown3 {
@@ -278,13 +286,28 @@
 
         .dropdown3 a:hover {
             background: #eee;
-            color: blue;
+            color: #137CC1;
         }
 
         .image-box {
         width: max-content;
         margin: 30px auto;
         position: relative;
+        display: block;
+        
+        }
+        .image-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(31, 30, 30, 0.5);
+            color: white;
+            font-size: 16px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
         }
 
         .image-box a img{
@@ -297,11 +320,10 @@
     filter: grayscale(0%);
     }
 
-        .detail-RO-TT {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    color: white;
-    text-align: center;
-    }
+    html {
+    scroll-behavior: smooth;
+}
+    section {
+    min-height: 100vh;
+    scroll-margin-top: 70px;
+}
