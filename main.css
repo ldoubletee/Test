@@ -285,6 +285,7 @@
         width: max-content;
         margin: 30px auto;
         position: relative;
+        -webkit-text-stroke: 1px black;
         }
 
         .image-box a img{
@@ -297,7 +298,7 @@
     filter: grayscale(0%);
     }
 
-        .image-RO-TT {
+        .detail-RO-TT {
     position: absolute;
     top: 50%;
     left: 50%;
